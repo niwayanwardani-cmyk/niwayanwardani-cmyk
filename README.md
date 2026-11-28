@@ -16,12 +16,14 @@ My research focuses on developing and evaluating intelligent technologies for ed
 - Generative AI and Large Language Models
 - Agentic AI
 - Digital Cultural Heritage
+
 **Research Projects**
 - SQL Programming Learning Assistant System
 - Generative AI for SQL Education
 - Agentic AI-based Mobile SQL Programming Learning Assistant System (SQL-PLAS)
 - KGM-MB Digital Heritage Dataset
 - Stable Diffusion XL for Child-Friendly Wayang Kamasan Visual Generation
+
 **Research Platforms**
 - ORCID (https://orcid.org/0009-0004-8030-7551)
 - Zenodo (niwayanwardani)
