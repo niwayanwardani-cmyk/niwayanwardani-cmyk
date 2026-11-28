@@ -1,6 +1,7 @@
 ## Hi there 👋
 
 Ni Wayan Wardani, Ph.D.
+
 Academic Researcher | Artificial Intelligence | Education Technology | Digital Cultural Heritage
 
 About Me
